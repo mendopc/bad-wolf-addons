@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "id": "hp1",
+      "type": "ebook",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg"
+    },
+    {
+      "id": "hp2",
+      "type": "ebook",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author": "J.K. Rowling",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780439064873-L.jpg"
+    },
+    {
+      "id": "hp3",
+      "type": "ebook",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "author": "J.K. Rowling",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780439136365-L.jpg"
+    },
+    {
+      "id": "hp4",
+      "type": "ebook",
+      "title": "Harry Potter and the Goblet of Fire",
+      "author": "J.K. Rowling",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780439139601-L.jpg"
+    },
+    {
+      "id": "hp5",
+      "type": "ebook",
+      "title": "Harry Potter and the Order of the Phoenix",
+      "author": "J.K. Rowling",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780439358071-L.jpg"
+    },
+    {
+      "id": "hp6",
+      "type": "ebook",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "author": "J.K. Rowling",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780439784542-L.jpg"
+    },
+    {
+      "id": "hp7",
+      "type": "ebook",
+      "title": "Harry Potter and the Deathly Hallows",
+      "author": "J.K. Rowling",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780545010221-L.jpg"
+    }
+  ]
+}
