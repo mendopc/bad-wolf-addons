@@ -1,0 +1,15 @@
+{
+  "id": "com.mendopc.harrypotter",
+  "name": "Harry Potter",
+  "version": "1.0.0",
+  "description": "A catalog row with the seven Harry Potter books (titles and covers only).",
+  "catalogs": [
+    {
+      "id": "harry-potter",
+      "name": "Harry Potter series",
+      "type": "ebook"
+    }
+  ],
+  "search": false,
+  "sources": false
+}
